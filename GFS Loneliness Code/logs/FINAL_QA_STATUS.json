@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-05 17:01:58.355591",
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "Sample_N_M1_M2_125754",
+      "pass": true,
+      "detail": "N=125754"
+    },
+    {
+      "check": "Sample_N_M1plus_M2plus_123991",
+      "pass": true,
+      "detail": "N=123991"
+    },
+    {
+      "check": "Batch1_R_vs_Python_PASS",
+      "pass": true,
+      "detail": "max|dB|=1.48e-14, max|dSE|=1.11e-14"
+    },
+    {
+      "check": "Batch2_R_vs_Python_PASS",
+      "pass": true,
+      "detail": "max|dEst|=5.27e-16, max|dSE|=9.37e-17"
+    },
+    {
+      "check": "Ordinal_svyolr_all_converged",
+      "pass": true,
+      "detail": "rows=138"
+    },
+    {
+      "check": "Ordinal_threshold_direction_consistent",
+      "pass": true,
+      "detail": "rows=12"
+    },
+    {
+      "check": "IPW_Bootstrap_500_all_23",
+      "pass": true,
+      "detail": "min=500"
+    },
+    {
+      "check": "PMM_M70_MCSE_under_0.10",
+      "pass": true,
+      "detail": "max_mcse_ratio=0.0946, n_gt01=0/184"
+    },
+    {
+      "check": "MNAR_6_scenarios_complete",
+      "pass": true,
+      "detail": "all_missing, equal_high_50, equal_low_50, orig_high, orig_high_eq_n, orig_low"
+    },
+    {
+      "check": "Fielding_windows_4_dates",
+      "pass": true,
+      "detail": "W1/W2 start & end present"
+    },
+    {
+      "check": "MetaReg_actual_W2_followup",
+      "pass": true,
+      "detail": "actual W2 follow-up rate included"
+    },
+    {
+      "check": "Figure2_and_S1_generated",
+      "pass": true,
+      "detail": "300 dpi TIFF + PNG"
+    }
+  ]
+}

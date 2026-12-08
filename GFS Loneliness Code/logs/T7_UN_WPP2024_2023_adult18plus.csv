@@ -1,0 +1,24 @@
+ISO3,country_code,country,sampling_frame,un_location,pop_total_2023_k,pop_18plus_2023_k,pop_weight
+ARG,1,Argentina,Probability,Argentina,45538.403,33306.114,0.0090761208016371
+AUS,2,Australia,Probability,Australia,26451.126,20712.375,0.00564424950892825
+BRA,3,Brazil,Probability,Brazil,211140.731,160097.067,0.0436274348931788
+EGY,4,Egypt,Probability,Egypt,114535.772,70953.158,0.0193351717124863
+DEU,5,Germany,Probability,Germany,84548.2349999999,70489.5399999999,0.0192088329575714
+IND,6,India,Probability,India,1438069.597,1001432.471,0.272896504271797
+IDN,7,Indonesia,Probability,Indonesia,281190.07,196991.444,0.0536813794197946
+ISR,8,Israel,Probability,Israel,9256.311,6255.556,0.00170467746364544
+JPN,9,Japan,Non-probability (opt-in panel),Japan,124370.947,106513.225,0.0290255085619401
+KEN,10,Kenya,Probability,Kenya,55339.008,30701.959,0.00836647255608714
+MEX,11,Mexico,Probability,Mexico,129739.765,90720.234,0.0247218214330494
+NGA,12,Nigeria,Probability,Nigeria,227882.95,117646.553,0.0320594088798292
+PHL,13,Philippines,Probability,Philippines,114891.201,75238.17,0.0205028638229638
+POL,14,Poland,Probability,Poland,38762.847,31699.802,0.00863839090744653
+ZAF,16,South Africa,Probability,South Africa,63212.389,43500.799,0.0118542351320762
+ESP,17,Spain,Probability,Spain,47911.584,40029.763,0.0109083564852058
+TZA,18,Tanzania,Probability,United Republic of Tanzania,66617.608,33655.834,0.00917142165140747
+TUR,19,Turkiye,Probability,Türkiye,87270.503,64427.412,0.0175568658129509
+GBR,20,United Kingdom,Probability,United Kingdom,68682.965,54279.42,0.0147914756120392
+USA,22,United States,Probability (Gallup Panel),United States of America,343477.333,269365.151,0.0734036594670643
+SWE,23,Sweden,Non-probability (opt-in panel),Sweden,10551.494,8361.755,0.00227862963820076
+HKG,24,Hong Kong,Non-probability (opt-in panel),"China, Hong Kong SAR",7442.739,6471.939,0.00176364316127743
+CHN,25,China,Probability/Mixed (W2 rollout),China,1422584.931,1136792.249,0.309782875849423
